@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+motor
+pydantic
+httpx
+asyncio
+python-multipart
+openai
